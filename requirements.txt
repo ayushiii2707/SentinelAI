@@ -1,0 +1,11 @@
+# SentinelAI — tested with Python 3.13.5 (works on Python 3.10+)
+pandas>=2.1,<3
+numpy>=1.26,<3
+scikit-learn>=1.4,<1.8
+scipy>=1.11,<2
+fairlearn>=0.11,<0.15
+shap>=0.45,<0.51
+joblib>=1.3
+streamlit>=1.50,<2          # st.navigation, dataframe row selection, width="stretch"
+altair>=5.0,<6              # interactive charts (ships with Streamlit)
+pytest>=8                   # tests only

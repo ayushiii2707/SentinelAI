@@ -1,0 +1,25 @@
+scenario_id,requirement,tier,cost,cost_inr,meets_all_must_haves,cheapest_adequate,features
+S1,Endpoint monitoring for 500 devices,low,20000,"₹20,000",True,True,EDR agent for Windows/Linux/macOS; Supports 500+ devices; 24x7 alerting; Central cloud console; Email support
+S1,Endpoint monitoring for 500 devices,mid,60000,"₹60,000",True,False,EDR agent for Windows/Linux/macOS; Supports 500+ devices; 24x7 alerting; Central cloud console; Built-in threat-intel feed; Phone support
+S1,Endpoint monitoring for 500 devices,high,120000,"₹1,20,000",True,False,EDR agent for Windows/Linux/macOS; Supports 500+ devices; 24x7 alerting; Central cloud console; Built-in threat-intel feed; Managed detection & response service; Dedicated account manager
+S2,Central log management (SIEM) for 50 GB/day with 90-day retention,low,150000,"₹1,50,000",False,False,Ingest 20 GB/day; 90-day retention; Correlation rules; Syslog + Windows event collection
+S2,Central log management (SIEM) for 50 GB/day with 90-day retention,mid,400000,"₹4,00,000",True,True,Ingest 50 GB/day; 90-day retention; Correlation rules; Syslog + Windows event collection
+S2,Central log management (SIEM) for 50 GB/day with 90-day retention,high,900000,"₹9,00,000",True,False,Ingest 50 GB/day; Burst to 200 GB/day; 90-day retention; Extended 365-day archive; Correlation rules; Syslog + Windows event collection; UEBA analytics
+S3,Email security for 200 mailboxes,low,30000,"₹30,000",True,True,Spam filtering; Phishing link protection; Attachment sandboxing; Supports 200 mailboxes
+S3,Email security for 200 mailboxes,mid,75000,"₹75,000",True,False,Spam filtering; Phishing link protection; Attachment sandboxing; Supports 200 mailboxes; Advanced reporting dashboard
+S3,Email security for 200 mailboxes,high,180000,"₹1,80,000",True,False,Spam filtering; Phishing link protection; Attachment sandboxing; Supports 200 mailboxes; Data-loss prevention; Email encryption
+S4,"Vulnerability scanning of 1,000 IP addresses with compliance reporting",low,25000,"₹25,000",False,False,Scan up to 256 IP addresses; Authenticated scans; Compliance (PCI/ISO) reports
+S4,"Vulnerability scanning of 1,000 IP addresses with compliance reporting",mid,80000,"₹80,000",True,True,"Scan 1,000 IP addresses; Authenticated scans; Compliance (PCI/ISO) reports"
+S4,"Vulnerability scanning of 1,000 IP addresses with compliance reporting",high,200000,"₹2,00,000",True,False,"Scan 1,000 IP addresses; Unlimited IP addresses; Authenticated scans; Compliance (PCI/ISO) reports; Web-application scanning"
+S5,Multi-factor authentication for 300 users including hardware tokens,low,36000,"₹36,000",False,False,Supports 300 users; Push notifications; Active Directory integration
+S5,Multi-factor authentication for 300 users including hardware tokens,mid,90000,"₹90,000",True,True,Supports 300 users; Hardware token (FIDO2) support; Push notifications; Active Directory integration
+S5,Multi-factor authentication for 300 users including hardware tokens,high,250000,"₹2,50,000",True,False,Supports 300 users; Hardware token (FIDO2) support; Push notifications; Active Directory integration; Single sign-on portal; Adaptive risk-based access
+S6,Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective,low,50000,"₹50,000",False,False,10 TB protected capacity; Daily backups
+S6,Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective,mid,120000,"₹1,20,000",False,False,10 TB protected capacity; Immutable backups; 24-hour recovery time objective
+S6,Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective,high,300000,"₹3,00,000",True,True,10 TB protected capacity; Immutable backups; 4-hour recovery time objective
+S7,Web application firewall for 3 public websites,low,24000,"₹24,000",True,True,Protects 3 websites; OWASP Top-10 rule set; Layer-7 DDoS mitigation; TLS termination
+S7,Web application firewall for 3 public websites,mid,72000,"₹72,000",True,False,Protects 3 websites; OWASP Top-10 rule set; Layer-7 DDoS mitigation; TLS termination; Bot management
+S7,Web application firewall for 3 public websites,high,144000,"₹1,44,000",True,False,Protects 3 websites; OWASP Top-10 rule set; Layer-7 DDoS mitigation; TLS termination; Bot management; API schema validation
+S8,"Security-awareness training for 400 employees, including deepfake/vishing awareness",low,40000,"₹40,000",True,True,Covers 400 employees; Phishing simulations; Deepfake / vishing awareness module; Completion reports
+S8,"Security-awareness training for 400 employees, including deepfake/vishing awareness",mid,100000,"₹1,00,000",True,False,Covers 400 employees; Phishing simulations; Deepfake / vishing awareness module; Completion reports; Gamified leaderboards
+S8,"Security-awareness training for 400 employees, including deepfake/vishing awareness",high,240000,"₹2,40,000",True,False,Covers 400 employees; Phishing simulations; Deepfake / vishing awareness module; Completion reports; In-person workshops

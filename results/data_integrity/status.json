@@ -1,0 +1,23 @@
+{
+  "experiment": "data_integrity",
+  "status": "COMPLETE",
+  "completed_at": "2026-09-30T09:50:29+00:00",
+  "files": [
+    "category_shift.csv",
+    "class_distribution.csv",
+    "feature_group_stats.csv",
+    "feature_histograms.csv",
+    "group_base_rates.csv",
+    "group_distribution.csv",
+    "group_missing.csv",
+    "group_tier_distribution.csv",
+    "indicators.csv",
+    "missing.csv",
+    "mitigation_comparison.csv",
+    "mitigation_effective_distribution.csv",
+    "mitigation_group_comparison.csv",
+    "sparsity.csv",
+    "summary.json"
+  ],
+  "notes": ""
+}

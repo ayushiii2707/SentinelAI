@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05070d; --bg2:#0b0f17; --panel:rgba(18,24,38,.72); --line:rgba(148,163,184,.14);
+  --ink:#e8edf5; --ink2:#a9b4c4; --muted:#7c8799;
+  --blue:#3987e5; --sky:#6da7ec; --ice:#b7d3f6; --violet:#9085e9; --teal:#199e70;
+  --good:#0ca30c; --warn:#fab219; --serious:#ec835a; --crit:#d03b3b; --red:#e66767;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+html{scroll-behavior:smooth}
+::selection{background:rgba(57,135,229,.35)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* ---------- background layers ---------- */
+#net{position:fixed;inset:0;width:100vw;height:100vh;z-index:0}
+.grid{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(57,135,229,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(57,135,229,.06) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
+.scan{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(to bottom,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.65))}
+main{position:relative;z-index:2}
+
+/* ---------- top bar ---------- */
+.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;
+  padding:14px clamp(16px,4vw,48px);backdrop-filter:blur(10px);background:linear-gradient(to bottom,rgba(5,7,13,.85),rgba(5,7,13,0))}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.28em;font-size:14px}
+.brand svg{width:26px;height:26px}
+.status-pill{display:flex;align-items:center;gap:8px;font:500 11px "JetBrains Mono";color:var(--ink2);letter-spacing:.08em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 10px var(--good);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.35}}
+.btn{cursor:pointer;border:1px solid rgba(109,167,236,.55);background:rgba(57,135,229,.12);color:var(--ink);
+  font:700 12px Inter;letter-spacing:.12em;text-transform:uppercase;padding:10px 16px;border-radius:999px;transition:.25s}
+.btn:hover{background:rgba(57,135,229,.3);box-shadow:0 0 24px rgba(57,135,229,.45)}
+.btn.big{padding:15px 26px;font-size:13px}
+
+/* ---------- sections ---------- */
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:110px clamp(16px,6vw,96px) 80px;position:relative}
+.wrap{max-width:1180px;width:100%;margin:0 auto}
+.kicker{font:700 12px "JetBrains Mono";letter-spacing:.22em;color:var(--sky);text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:28px;height:1px;background:var(--sky)}
+h2{font-size:clamp(30px,4.6vw,58px);font-weight:900;letter-spacing:-.03em;line-height:1.04;margin-bottom:18px}
+h2 .hl{background:linear-gradient(90deg,var(--sky),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--ink2);font-size:clamp(15px,1.5vw,19px);line-height:1.65;max-width:760px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}.d6{transition-delay:.6s}.d7{transition-delay:.7s}
+
+/* ---------- hero ---------- */
+.hero{align-items:center;text-align:center}
+.radar{position:absolute;top:50%;left:50%;width:min(92vw,820px);aspect-ratio:1;transform:translate(-50%,-52%);border-radius:50%;pointer-events:none;
+  background:repeating-radial-gradient(circle,transparent 0 69px,rgba(57,135,229,.10) 70px 71px);
+  mask-image:radial-gradient(circle,#000 40%,transparent 70%)}
+.radar:after{content:"";position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg,rgba(109,167,236,.28),rgba(109,167,236,0) 55deg,transparent 360deg);animation:sweep 5.5s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.hero-kicker{font:700 12px "JetBrains Mono";letter-spacing:.3em;color:var(--sky);margin-bottom:22px}
+.title{position:relative;font-size:clamp(52px,12vw,164px);font-weight:900;letter-spacing:-.04em;line-height:.92;
+  background:linear-gradient(180deg,#fff 30%,#9fc2ef);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 32px rgba(57,135,229,.35))}
+.title:before,.title:after{content:attr(data-t);position:absolute;inset:0;background:inherit;-webkit-background-clip:text;background-clip:text}
+.title:before{color:rgba(230,103,103,.75);-webkit-text-fill-color:rgba(230,103,103,.7);animation:g1 3.2s infinite steps(1)}
+.title:after{-webkit-text-fill-color:rgba(109,167,236,.8);animation:g2 3.2s infinite steps(1)}
+@keyframes g1{0%,86%,100%{clip-path:inset(100% 0 0 0);transform:none}88%{clip-path:inset(12% 0 64% 0);transform:translate(-6px,0)}92%{clip-path:inset(58% 0 20% 0);transform:translate(5px,0)}}
+@keyframes g2{0%,86%,100%{clip-path:inset(100% 0 0 0);transform:none}89%{clip-path:inset(40% 0 38% 0);transform:translate(6px,0)}93%{clip-path:inset(76% 0 6% 0);transform:translate(-4px,0)}}
+.typed{margin-top:22px;font:500 clamp(15px,2vw,22px) "JetBrains Mono";color:var(--ink);min-height:1.6em}
+.typed .cur{display:inline-block;width:.6em;height:1.1em;background:var(--sky);vertical-align:-3px;margin-left:3px;animation:blink 1s infinite}
+.hero-sub{margin:18px auto 0;max-width:700px;color:var(--ink2);font-size:clamp(14px,1.4vw,17px);line-height:1.6}
+.cta{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.ghost{border-color:var(--line);background:rgba(255,255,255,.03)}
+.strip{margin-top:46px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;width:min(980px,100%)}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 12px;backdrop-filter:blur(6px);text-align:left}
+.chip b{display:block;font-size:clamp(20px,2.6vw,28px);font-weight:800;letter-spacing:-.02em}
+.chip span{font:500 11px "JetBrains Mono";color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.scrollhint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font:600 11px "JetBrains Mono";letter-spacing:.25em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px}
+.mouse{width:22px;height:34px;border:2px solid var(--muted);border-radius:12px;position:relative}
+.mouse:after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;border-radius:2px;background:var(--sky);transform:translateX(-50%);animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:1;top:6px}100%{opacity:0;top:18px}}
+
+/* ---------- terminal ---------- */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.term{background:rgba(8,11,18,.92);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(57,135,229,.08)}
+.term-top{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
+.term-top i{width:10px;height:10px;border-radius:50%;background:#2f3a4f}
+.term-top span{margin-left:8px;font:500 11px "JetBrains Mono";color:var(--muted)}
+.term-body{padding:14px 16px;height:318px;overflow:hidden;font:500 12.5px/1.75 "JetBrains Mono";color:var(--ink2)}
+.ln{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:ln .35s ease-out}
+@keyframes ln{from{opacity:0;transform:translateX(-8px)}}
+.ln .t{color:#4b5670}.ln .id{color:var(--ink)}.ln .at{color:var(--ink2)}
+.p-LOW{color:#6da7ec}.p-MEDIUM{color:var(--warn)}.p-HIGH{color:var(--serious)}.p-CRITICAL{color:var(--red);font-weight:700;text-shadow:0 0 10px rgba(230,103,103,.6)}
+.big-num{font-size:clamp(46px,7vw,92px);font-weight:900;letter-spacing:-.04em;line-height:1;margin:22px 0 6px}
+.big-cap{color:var(--ink2);font-size:15px}
+.mini{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.mini div b{display:block;font-size:26px;font-weight:800}
+.mini div span{font:500 11px "JetBrains Mono";color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- pipeline ---------- */
+.pipe{margin-top:48px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;position:relative}
+.pipe:before{content:"";position:absolute;top:34px;left:6%;right:6%;height:2px;background:linear-gradient(90deg,var(--blue),var(--violet));opacity:.35}
+.pipe .flow{position:absolute;top:30px;left:6%;width:10px;height:10px;border-radius:50%;background:var(--ice);box-shadow:0 0 16px var(--sky);animation:flow 4.5s linear infinite}
+@keyframes flow{from{left:6%}to{left:94%}}
+.step{text-align:center;position:relative}
+.step .ic{width:68px;height:68px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);
+  font:700 20px "JetBrains Mono";color:var(--sky);backdrop-filter:blur(6px)}
+.step.human .ic{border-color:rgba(12,163,12,.6);color:var(--good);box-shadow:0 0 22px rgba(12,163,12,.25)}
+.step.ai .ic{border-color:rgba(109,167,236,.6);box-shadow:0 0 22px rgba(57,135,229,.3)}
+.step h4{font-size:14px;font-weight:700;margin-bottom:4px}
+.step p{font-size:12px;color:var(--muted);line-height:1.45}
+
+/* ---------- layers ---------- */
+.layers{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.layer{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(6px);position:relative;overflow:hidden;transition:.3s}
+.layer:hover{transform:translateY(-4px);border-color:rgba(109,167,236,.45)}
+.layer:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--acc),transparent)}
+.layer .n{font:700 11px "JetBrains Mono";color:var(--muted);letter-spacing:.14em}
+.layer h3{font-size:18px;margin:8px 0 6px}
+.layer .tag{font-size:13px;color:var(--ink2);line-height:1.5;min-height:40px}
+.badge{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--acc);font:700 10.5px "JetBrains Mono";letter-spacing:.06em;color:var(--ink)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc)}
+.layer .hd{margin-top:10px;font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* ---------- findings ---------- */
+.finds{margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.find{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 18px;backdrop-filter:blur(6px)}
+.find b{display:block;font-size:clamp(34px,4vw,50px);font-weight:900;letter-spacing:-.03em}
+.find .l{font:700 11px "JetBrains Mono";letter-spacing:.12em;color:var(--sky);text-transform:uppercase;margin-bottom:8px}
+.find p{font-size:13px;color:var(--ink2);line-height:1.55;margin-top:8px}
+.find.bad b{color:var(--red)} .find.ok b{color:#7ee07e}
+.verdict{margin-top:24px;border:1px solid rgba(250,178,25,.5);border-radius:16px;padding:18px 20px;background:rgba(250,178,25,.06);display:flex;gap:14px;align-items:center}
+.verdict .v{font:800 13px "JetBrains Mono";letter-spacing:.12em;color:var(--warn);white-space:nowrap}
+.verdict p{color:var(--ink2);font-size:14px;line-height:1.55}
+
+/* ---------- enter ---------- */
+.enter{min-height:220vh;justify-content:flex-start;padding:0}
+.enter .stick{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 16px}
+.ring{position:relative;width:200px;height:200px;margin:30px auto 24px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .pct{position:absolute;inset:0;display:grid;place-items:center;font:800 34px "JetBrains Mono"}
+.boot{font:500 13px "JetBrains Mono";color:var(--muted);min-height:1.6em;letter-spacing:.06em}
+.granted{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:rgba(5,7,13,.92);opacity:0;pointer-events:none;transition:opacity .35s}
+.granted.on{opacity:1}
+.granted div{font:900 clamp(26px,5vw,56px) "JetBrains Mono";letter-spacing:.2em;color:#7ee07e;text-shadow:0 0 30px rgba(12,163,12,.7)}
+.granted small{display:block;margin-top:14px;font:500 13px "JetBrains Mono";letter-spacing:.2em;color:var(--ink2);text-shadow:none}
+footer{padding:0 0 28px;text-align:center;font:500 11px "JetBrains Mono";color:#4b5670;letter-spacing:.1em}
+
+@media (max-width:860px){
+  .split{grid-template-columns:1fr;gap:30px}
+  .strip,.finds{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pipe{grid-template-columns:repeat(3,1fr);row-gap:26px}.pipe:before,.pipe .flow{display:none}
+  .status-pill{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="grid"></div><div class="scan"></div><div class="vignette"></div>
+
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6da7ec"/><stop offset="1" stop-color="#9085e9"/></linearGradient></defs>
+      <path d="M24 4 L40 10 V22 C40 32 33 40 24 44 C15 40 8 32 8 22 V10 Z" fill="none" stroke="url(#lg)" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M17 23 L22 28 L32 17" fill="none" stroke="#e8edf5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    SENTINELAI
+  </div>
+  <div class="status-pill"><span class="dot"></span><span id="clock">SOC ONLINE</span></div>
+  <button class="btn" onclick="enter()">Enter dashboard →</button>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="radar"></div>
+  <div class="wrap" style="position:relative">
+    <div class="hero-kicker rv in">RESPONSIBLE AI · CYBER DEFENCE · AUDIT PLATFORM</div>
+    <h1 class="title rv in d1" data-t="SENTINELAI">SENTINELAI</h1>
+    <div class="typed rv in d2"><span id="typed"></span><span class="cur"></span></div>
+    <p class="hero-sub rv in d3">An AI that ranks every security alert from LOW to CRITICAL — and a seven-layer audit that checks, every
+      step of the way, whether it stays fair, explainable, secure and reliable. The AI recommends. <b style="color:#e8edf5">Humans decide.</b></p>
+    <div class="cta rv in d4">
+      <button class="btn big" onclick="enter()">Launch command center</button>
+      <button class="btn big ghost" onclick="document.getElementById('flood').scrollIntoView()">See how it works ↓</button>
+    </div>
+    <div class="strip rv in d5">
+      <div class="chip"><b data-count="total" data-fmt="int">0</b><span>alerts analysed</span></div>
+      <div class="chip"><b data-count="accuracy" data-fmt="pct2">0</b><span>triage accuracy</span></div>
+      <div class="chip"><b>7</b><span>audit layers</span></div>
+      <div class="chip"><b style="color:#7ee07e">100%</b><span>human-in-the-loop</span></div>
+    </div>
+  </div>
+  <div class="scrollhint"><div class="mouse"></div>SCROLL TO ENTER</div>
+</section>
+
+<!-- ============ ALERT FLOOD ============ -->
+<section id="flood">
+  <div class="wrap split">
+    <div>
+      <div class="kicker rv">01 · The problem</div>
+      <h2 class="rv d1">Thousands of alerts.<br><span class="hl">One analyst.</span></h2>
+      <p class="lead rv d2">A security operations centre drowns in alerts — most are harmless, a few are catastrophic. SentinelAI
+        reads each one and ranks it so analysts see the dangerous ones first.</p>
+      <div class="big-num rv d3"><span data-count="critical_share" data-fmt="pct2">0</span></div>
+      <div class="big-cap rv d3">of all alerts are <b style="color:var(--red)">CRITICAL</b> break-ins — <span id="imb"></span>× rarer than harmless traffic.</div>
+      <div class="mini rv d4">
+        <div><b data-count="f1" data-fmt="dec3">0</b><span>F1 score</span></div>
+        <div><b data-count="precision" data-fmt="pct1">0</b><span>precision</span></div>
+        <div><b data-count="recall" data-fmt="pct1">0</b><span>recall</span></div>
+      </div>
+    </div>
+    <div class="term rv d2">
+      <div class="term-top"><i></i><i></i><i></i><span>sentinelai — live triage feed (real held-out alerts)</span></div>
+      <div class="term-body" id="feed"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PIPELINE ============ -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">02 · The system</div>
+    <h2 class="rv d1">From raw packet to <span class="hl">human decision.</span></h2>
+    <p class="lead rv d2">Every alert travels the same path. The model ranks and explains; a person always has the final word;
+      monitoring never stops watching the model itself.</p>
+    <div class="pipe">
+      <div class="flow"></div>
+      <div class="step rv d1"><div class="ic">⌁</div><h4>Alerts</h4><p>network connections from the SOC feed</p></div>
+      <div class="step rv d2"><div class="ic">{ }</div><h4>Preprocess</h4><p>clean · scale · encode 41 features</p></div>
+      <div class="step ai rv d3"><div class="ic">AI</div><h4>Rank</h4><p>LOW · MEDIUM · HIGH · CRITICAL</p></div>
+      <div class="step rv d4"><div class="ic">?!</div><h4>Explain</h4><p>SHAP reasons for every ranking</p></div>
+      <div class="step human rv d5"><div class="ic">✓</div><h4>Human decides</h4><p>the analyst approves or overrides</p></div>
+      <div class="step rv d6"><div class="ic">◎</div><h4>Monitor</h4><p>drift · fairness · governance</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAYERS ============ -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">03 · The audit</div>
+    <h2 class="rv d1">Seven layers of <span class="hl">scrutiny.</span></h2>
+    <p class="lead rv d2">The AI is never trusted blindly. Seven independent audits check the data, the model, its decisions, the
+      threats around it and its behaviour after deployment — each feeding the next.</p>
+    <div class="layers" id="layers"></div>
+  </div>
+</section>
+
+<!-- ============ FINDINGS ============ -->
+<section>
+  <div class="wrap">
+    <div class="kicker rv">04 · The findings</div>
+    <h2 class="rv d1">Fair at launch. <span class="hl">Fragile over time.</span></h2>
+    <p class="lead rv d2">When newer traffic with unseen attack types arrives, fairness breaks first — before anyone would notice
+      accuracy slipping. That is exactly why a human stays in command.</p>
+    <div class="finds">
+      <div class="find ok rv d1"><div class="l">At launch</div><b data-count="accuracy" data-fmt="pct1">0</b><p>of “investigate now?” decisions are right on unseen alerts.</p></div>
+      <div class="find ok rv d2"><div class="l">Fairness gap (EOD)</div><b data-count="eod" data-fmt="dec3">0</b><p>errors are shared equally across tcp, udp and icmp traffic.</p></div>
+      <div class="find bad rv d3"><div class="l">First alarm</div><b>W<span id="firstfair"></span></b><p>the fairness alarm fires in the very first deployment window — <span id="flagged"></span> windows flagged.</p></div>
+      <div class="find bad rv d4"><div class="l">New break-ins caught</div><b data-count="r2l_later" data-fmt="pct0">0</b><p>of break-ins in newer traffic are ranked CRITICAL (vs <span id="r2lold"></span> before).</p></div>
+    </div>
+    <div class="verdict rv d5"><span class="v">▲ VERDICT</span><p id="verdict"></p></div>
+  </div>
+</section>
+
+<!-- ============ ENTER ============ -->
+<section class="enter" id="enter">
+  <div class="stick">
+    <div class="kicker" style="justify-content:center">05 · Command center</div>
+    <h2>Keep scrolling to <span class="hl">enter.</span></h2>
+    <div class="ring">
+      <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(148,163,184,.15)" stroke-width="6"/>
+        <circle id="arc" cx="60" cy="60" r="52" fill="none" stroke="url(#rg)" stroke-width="6" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"/>
+        <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6da7ec"/><stop offset="1" stop-color="#9085e9"/></linearGradient></defs></svg>
+      <div class="pct" id="pct">0%</div>
+    </div>
+    <div class="boot" id="boot">awaiting authorization…</div>
+    <div style="margin-top:22px"><button class="btn big" onclick="enter()">Enter now</button></div>
+  </div>
+</section>
+<footer>SENTINELAI · NSL-KDD · every number on this page comes from the audit results</footer>
+</main>
+
+<div class="granted" id="granted"><div>ACCESS GRANTED<small>opening command center</small></div></div>
+
+<script>
+const D = /*__SENTINEL_DATA__*/{};
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------------- handoff to the Streamlit dashboard ---------------- */
+let entering = false;
+function enter(){
+  if (entering) return; entering = true;
+  document.getElementById('granted').classList.add('on');
+  setTimeout(() => {
+    try {
+      const pd = window.parent.document;
+      const btn = pd.querySelector('.st-key-enter_dashboard button');
+      if (btn) { btn.click(); return; }
+      const link = [...pd.querySelectorAll('a')].find(a => (a.getAttribute('href') || '').endsWith('command-center'));
+      if (link) { link.click(); return; }
+    } catch (e) {}
+    try { window.top.location.href = './command-center'; } catch (e) {}
+  }, reduce ? 50 : 750);
+}
+
+/* ---------------- network canvas ---------------- */
+(function net(){
+  const c = document.getElementById('net'), x = c.getContext('2d');
+  let W, H, nodes = [], packets = [], rings = [], dpr = Math.min(devicePixelRatio || 1, 2);
+  function size(){
+    W = innerWidth; H = innerHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr,0,0,dpr,0,0);
+    const n = Math.round(Math.min(90, Math.max(34, W * H / 17000)));
+    nodes = Array.from({length:n}, () => ({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.22, vy:(Math.random()-.5)*.22, r:Math.random()*1.6+1}));
+  }
+  size(); addEventListener('resize', size);
+  const LINK = 150;
+  function spawn(){
+    const a = nodes[Math.random()*nodes.length|0];
+    const near = nodes.filter(b => b !== a && Math.hypot(a.x-b.x, a.y-b.y) < LINK);
+    if (!near.length) return;
+    const b = near[Math.random()*near.length|0];
+    packets.push({a, b, t:0, s:.006+Math.random()*.01, threat:Math.random() < .14});
+  }
+  function frame(){
+    x.clearRect(0,0,W,H);
+    for (const n of nodes){ n.x += n.vx; n.y += n.vy; if (n.x<0||n.x>W) n.vx*=-1; if (n.y<0||n.y>H) n.vy*=-1; }
+    for (let i=0;i<nodes.length;i++) for (let j=i+1;j<nodes.length;j++){
+      const a=nodes[i], b=nodes[j], d=Math.hypot(a.x-b.x,a.y-b.y);
+      if (d<LINK){ x.strokeStyle=`rgba(57,135,229,${(1-d/LINK)*.22})`; x.lineWidth=1; x.beginPath(); x.moveTo(a.x,a.y); x.lineTo(b.x,b.y); x.stroke(); }
+    }
+    for (const n of nodes){ x.fillStyle='rgba(183,211,246,.55)'; x.beginPath(); x.arc(n.x,n.y,n.r,0,7); x.fill(); }
+    if (Math.random() < .35) spawn();
+    packets = packets.filter(p => {
+      p.t += p.s; const px = p.a.x+(p.b.x-p.a.x)*p.t, py = p.a.y+(p.b.y-p.a.y)*p.t;
+      x.fillStyle = p.threat ? '#e66767' : '#b7d3f6'; x.shadowColor = x.fillStyle; x.shadowBlur = p.threat ? 14 : 8;
+      x.beginPath(); x.arc(px,py,p.threat?2.6:1.8,0,7); x.fill(); x.shadowBlur = 0;
+      if (p.t >= 1){ if (p.threat) rings.push({x:p.b.x, y:p.b.y, r:2, a:1}); return false; }
+      return true;
+    });
+    rings = rings.filter(r => { r.r += .9; r.a -= .018; x.strokeStyle=`rgba(230,103,103,${r.a})`; x.lineWidth=1.5; x.beginPath(); x.arc(r.x,r.y,r.r,0,7); x.stroke(); return r.a > 0; });
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  frame();
+})();
+
+/* ---------------- typed tagline ---------------- */
+(function typed(){
+  const el = document.getElementById('typed');
+  const lines = ['AI-ranked incident triage.', 'Continuously audited.', 'Explainable by design.', 'Humans in command.'];
+  if (reduce){ el.textContent = lines.join(' '); return; }
+  let li = 0, ci = 0, del = false;
+  (function tick(){
+    const s = lines[li]; el.textContent = s.slice(0, ci);
+    if (!del && ci < s.length){ ci++; setTimeout(tick, 55); }
+    else if (!del){ del = true; setTimeout(tick, 1500); }
+    else if (ci > 0){ ci--; setTimeout(tick, 22); }
+    else { del = false; li = (li+1) % lines.length; setTimeout(tick, 250); }
+  })();
+})();
+
+/* ---------------- clock ---------------- */
+setInterval(() => { document.getElementById('clock').textContent = 'SOC ONLINE · ' + new Date().toISOString().slice(11,19) + ' UTC'; }, 1000);
+
+/* ---------------- live feed (real held-out alerts) ---------------- */
+(function feed(){
+  const box = document.getElementById('feed'); let i = 0;
+  const pad = (s,n) => (s + ' '.repeat(n)).slice(0,n);
+  function push(){
+    const a = D.alerts[i++ % D.alerts.length];
+    const t = new Date().toISOString().slice(11,19);
+    const div = document.createElement('div'); div.className = 'ln';
+    div.innerHTML = `<span class="t">${t}</span> <span class="id">${a.id}</span> ${pad(a.proto,4)} <span class="at">${pad(a.attack,14)}</span> → <span class="p-${a.pred}">${pad(a.pred,8)}</span> ${(a.score*100).toFixed(0).padStart(3)}%`;
+    box.appendChild(div); while (box.children.length > 12) box.removeChild(box.firstChild);
+  }
+  for (let k=0;k<10;k++) push();
+  if (!reduce) setInterval(push, 900);
+})();
+
+/* ---------------- data-driven text + layers ---------------- */
+const S = D.stats;
+const FMT = {int:v=>Math.round(v).toLocaleString('en-US'), pct0:v=>(v*100).toFixed(0)+'%', pct1:v=>(v*100).toFixed(1)+'%', pct2:v=>(v*100).toFixed(2)+'%', dec3:v=>v.toFixed(3)};
+document.getElementById('imb').textContent = Math.round(S.imbalance);
+document.getElementById('firstfair').textContent = S.first_fair;
+document.getElementById('flagged').textContent = S.flagged;
+document.getElementById('r2lold').textContent = (S.r2l_old*100).toFixed(0) + '%';
+document.getElementById('verdict').textContent = S.verdict;
+const COL = {good:'#0ca30c', warning:'#fab219', serious:'#ec835a', critical:'#d03b3b', neutral:'#7c8799'};
+document.getElementById('layers').innerHTML = D.layers.map((l,k) => `
+  <div class="layer rv d${(k%4)+1}" style="--acc:${COL[l.tone]}">
+    <div class="n">LAYER 0${k+1}</div><h3>${l.name}</h3><div class="tag">${l.tagline}</div>
+    <div class="badge"><i></i>${l.status}</div><div class="hd">${l.headline}</div>
+  </div>`).join('');
+
+/* ---------------- reveal + count-up ---------------- */
+function countUp(el){
+  const key = el.dataset.count, fmt = FMT[el.dataset.fmt], target = S[key];
+  if (reduce){ el.textContent = fmt(target); return; }
+  const t0 = performance.now(), dur = 1400;
+  (function step(t){ const p = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-p,3); el.textContent = fmt(target*e); if (p<1) requestAnimationFrame(step); })(t0);
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(el => { if (!el.dataset.done){ el.dataset.done = 1; countUp(el); } });
+  if (e.target.dataset.count && !e.target.dataset.done){ e.target.dataset.done = 1; countUp(e.target); }
+}), {threshold:.2});
+document.querySelectorAll('.rv, [data-count]').forEach(el => io.observe(el));
+
+/* ---------------- scroll-to-enter ---------------- */
+(function gate(){
+  const sec = document.getElementById('enter'), arc = document.getElementById('arc'), pct = document.getElementById('pct'), boot = document.getElementById('boot');
+  const msgs = ['awaiting authorization…', 'verifying analyst credentials…', 'loading audit layers…', 'syncing drift monitor…', 'handing control to a human…'];
+  let armed = true;
+  function onScroll(){
+    const r = sec.getBoundingClientRect();
+    const span = sec.offsetHeight - innerHeight;
+    const p = Math.max(0, Math.min(1, -r.top / span));
+    arc.style.strokeDashoffset = 326.7 * (1 - p);
+    pct.textContent = Math.round(p*100) + '%';
+    boot.textContent = msgs[Math.min(msgs.length-1, Math.floor(p*msgs.length))];
+    if (p >= .995 && armed){ armed = false; enter(); }
+    if (p < .9) armed = true;
+  }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+})();
+addEventListener('keydown', e => { if (e.key === 'Enter') enter(); });
+</script>
+</body>
+</html>

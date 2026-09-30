@@ -1,0 +1,10 @@
+stakeholder,role,how_affected,oversight_role
+SOC analysts,Primary users; make the final triage decision,"Workload, alert fatigue, accountability for overrides",Decision-maker (human-in-the-loop)
+Security engineers,Maintain detection pipeline and model,Must retrain / fix drift,Technical owner
+System administrators,"Act on incidents (patching, isolation)",Receive tasks driven by the ranking,Executes approved actions
+Employees,Their activity appears in logs,Privacy; wrongful suspicion,Affected party
+Customers,Depend on the organisation's security,Harm from missed breaches,Affected party
+Organisations,Deploy SentinelAI,"Security outcome, legal liability",Accountable deployer
+Management,Budget and risk acceptance,Procurement and governance decisions,Risk owner
+Cybersecurity vendors,Supply tools/data,Affected by procurement advice (Procurement AI Audit),Supplier
+Incident-response teams,Handle escalated incidents,Depend on correct CRITICAL ranking,Escalation owner

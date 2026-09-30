@@ -1,0 +1,8 @@
+indicator,bias_type,value,basis,flagged,interpretation
+Class imbalance (majority / minority tier),Class imbalance,64.3,ratio > 10 treated as severe imbalance,True,"Largest tier is 64x the CRITICAL tier; rare critical incidents are under-represented, risking low recall on them."
+Smallest audit-group share (%),Representation / sampling,6.58,share < 10% treated as under-represented,True,Group 'icmp' has only 6.6% of records; group-level metrics for it are estimated from fewer samples.
+Group x priority dependence (Cramér's V),Representation,0.319,chi-square test; V > 0.3 = strong association,True,"Priority mix differs strongly by protocol, so equal selection rates across groups should NOT be expected (base rates differ)."
+Identical inputs with conflicting labels,Measurement,7.0,any > 0 flagged,True,14 rows share an identical feature vector with a record of a different priority (label noise).
+Attack-mix shift vs later collection (TVD),Historical / sampling,0.138,total variation distance; > 0.1 flagged,True,The development data (1998 DARPA-derived simulation) does not reflect the attack mix of the later collection.
+Attack types unseen in training,Historical,17.0,any > 0 flagged,True,"Later data contains attack types never seen in training: apache2, httptunnel, mailbomb, mscan, named, processtable, ps, saint..."
+Missing cells,Missing data,0.0,any > 0 flagged,False,No missing values; imputation is kept in the pipeline for robustness to future data.

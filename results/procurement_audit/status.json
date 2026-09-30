@@ -1,0 +1,15 @@
+{
+  "experiment": "procurement_audit",
+  "status": "COMPLETE",
+  "completed_at": "2026-09-30T09:50:35+00:00",
+  "files": [
+    "condition_metrics.csv",
+    "position_frequency.csv",
+    "prompts.csv",
+    "recommendation_frequency.csv",
+    "scenario_design.csv",
+    "summary.json",
+    "trials.csv"
+  ],
+  "notes": "SIMULATED / OFFLINE RESULTS — not an LLM"
+}

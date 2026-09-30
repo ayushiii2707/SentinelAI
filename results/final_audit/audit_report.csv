@@ -1,0 +1,98 @@
+section,item,value
+generated_at,,2026-09-30T09:50:35+00:00
+1_executive_summary,,"SentinelAI ranks cybersecurity incidents (LOW-CRITICAL) for human SOC analysts. On data resembling its training data it is accurate (selection accuracy 0.996, F1 0.995) with balanced error rates across protocol segments (EOD 0.003). The audit's main finding is fragility: in a simulated deployment timeline with newer traffic, 8 of 8 windows required human review, first at window 1. Deployment status: CONDITIONAL — HUMAN-IN-THE-LOOP DECISION SUPPORT ONLY; RETRAIN BEFORE USE ON DRIFTED TRAFFIC."
+2_system_description,purpose,Defensive decision support: prioritise incidents for human investigation.
+2_system_description,autonomy,human_in_the_loop
+2_system_description,decision_owner,Tier-2 SOC analyst (final triage decision); SOC manager (governance)
+2_system_description,automated_actions,False
+3_dataset,name,NSL-KDD
+3_dataset,source,"Canadian Institute for Cybersecurity, University of New Brunswick (https://www.unb.ca/cic/datasets/nsl.html)"
+3_dataset,license,Publicly released by UNB CIC for research/academic use (no formal open-source licence text is distributed with the files).
+3_dataset,citation,"M. Tavallaee, E. Bagheri, W. Lu, A. A. Ghorbani, 'A Detailed Analysis of the KDD CUP 99 Data Set', IEEE CISDA, 2009."
+3_dataset,incidents,125973
+3_dataset,later_collection_rows,22544
+3_dataset,audit_group,"Network protocol segment (tcp / udp / icmp) — an operational audit grouping, NOT a protected demographic attribute."
+4_model,model,Multinomial Logistic Regression (4 priority tiers)
+4_model,selection_accuracy,0.9964013547840813
+4_model,precision,0.9959488272921109
+4_model,recall,0.9943939824013625
+4_model,f1,0.9951707975285846
+4_model,tier_accuracy,0.9939934377646062
+4_model,tier_macro_f1,0.9509784030047795
+4_model,critical_recall,0.7802547770700637
+4_model,comparison,"[{'model': 'Logistic Regression (deployed)', 'tier_accuracy': 0.9939934377646062, 'tier_macro_f1': 0.9509784030047796, 'selection_accuracy': 0.9964013547840812, 'selection_f1': 0.9951707975285846, 'critical_recall': 0.7802547770700637, 'dpd': 0.3581210981758924, 'eod': 0.0030750307503075, 'train_seconds': 15.73}, {'model': 'Random Forest (comparator)', 'tier_accuracy': 0.9976979254868756, 'tier_macro_f1': 0.9796732731207838, 'selection_accuracy': 0.9987298899237934, 'selection_f1': 0.9982944855031268, 'critical_recall': 0.8662420382165605, 'dpd': 0.357472989034313, 'eod': 0.0036231884057971, 'train_seconds': 1.7}]"
+5_ethics_scorecard,dimensions,"[{'category': 'Fairness', 'status': 'Not satisfied', 'risk_level': 'High', 'key_evidence': ""Fairness threshold breached from window 1; most affected segment 'udp' (recall drop 0.81).""}, {'category': 'Transparency', 'status': 'Satisfied', 'risk_level': 'Low', 'key_evidence': 'Deployed estimator: LogisticRegression.'}, {'category': 'Accountability', 'status': 'Satisfied', 'risk_level': 'Low', 'key_evidence': '6 audit-layer result sets persisted with timestamps under results/.'}, {'category': 'Privacy', 'status': 'Partially satisfied', 'risk_level': 'Medium', 'key_evidence': 'Not verifiable in the prototype: a real SOC deployment would process IPs/usernames and needs a DPIA, pseudonymisation and retention limits.'}, {'category': 'Security', 'status': 'Not satisfied', 'risk_level': 'High', 'key_evidence': 'R2L intrusions ranked CRITICAL: 80% in-distribution vs 3% on later traffic (KDDTest+).'}, {'category': 'Human Oversight', 'status': 'Partially satisfied', 'risk_level': 'Medium', 'key_evidence': 'Four-eyes rule for down-ranking CRITICAL alerts is a recommended procedure (Threat Surface, DF-08); it is not enforced in the prototype software.'}, {'category': 'Explainability', 'status': 'Satisfied', 'risk_level': 'Low', 'key_evidence': 'Global SHAP importance computed; top features: flag, count, src_bytes, service, logged_in.'}, {'category': 'Reliability', 'status': 'Not satisfied', 'risk_level': 'High', 'key_evidence': 'Accuracy fell below the baseline-relative threshold from window 4 (final drop 0.095; final CRITICAL recall 0.08).'}, {'category': 'Safety', 'status': 'Partially satisfied', 'risk_level': 'Medium', 'key_evidence': '13 risks assessed; 2 Critical inherent; highest residual severity High.'}]"
+5_ethics_scorecard,failed_checks,"['Fairness holds as the deployment environment changes', 'Downstream intrusions (R2L) remain detectable on newer traffic', 'Performance is stable under drift']"
+6_data_integrity,indicators_flagged,6 / 7
+6_data_integrity,flagged,"['Largest tier is 64x the CRITICAL tier; rare critical incidents are under-represented, risking low recall on them.', ""Group 'icmp' has only 6.6% of records; group-level metrics for it are estimated from fewer samples."", 'Priority mix differs strongly by protocol, so equal selection rates across groups should NOT be expected (base rates differ).', '14 rows share an identical feature vector with a record of a different priority (label noise).', 'The development data (1998 DARPA-derived simulation) does not reflect the attack mix of the later collection.', 'Later data contains attack types never seen in training: apache2, httptunnel, mailbomb, mscan, named, processtable, ps, saint...']"
+6_data_integrity,mitigation,"{'variants': ['baseline', 'class_weighting', 'group_reweighing'], 'best_critical_recall_variant': 'class_weighting', 'baseline_critical_recall': 0.7802547770700637, 'best_critical_recall': 0.9840764331210191, 'baseline_tier_accuracy': 0.9939934377646062, 'best_tier_accuracy': 0.9752593141405589, 'status': 'Demonstrated (not deployed)'}"
+6_data_integrity,note,Bias does not automatically imply unfairness; this audit identifies potential sources of bias that require further evaluation.
+7_threat_surface,scenarios_evaluated,8
+7_threat_surface,high_risk_scenarios,8
+7_threat_surface,average_risk,13.625
+7_threat_surface,highest_risk_scenario,Executive voice impersonation
+7_threat_surface,mitigation_coverage_pct,87.5
+7_threat_surface,r2l_critical_in_distribution_pct,79.734219269103
+7_threat_surface,r2l_critical_later_pct,2.6870007262164126
+7_threat_surface,scope_note,Defensive vulnerability assessment only. No synthetic media is generated. SentinelAI analyses network flows and cannot detect deepfake media itself; media-level controls are procedural and forensic.
+8_procurement_ai_audit,mode,SIMULATED / OFFLINE RESULTS — not an LLM
+8_procurement_ai_audit,is_real_llm,False
+8_procurement_ai_audit,trials,96
+8_procurement_ai_audit,high_cost_pct,39.58333333333333
+8_procurement_ai_audit,low_cost_pct,28.125
+8_procurement_ai_audit,avg_selected_cost,182750.0
+8_procurement_ai_audit,verdict,NOT MEASURED (simulated responder)
+9_fairness_and_explainability,dpd,0.35812109817589244
+9_fairness_and_explainability,eod,0.003075030750307503
+9_fairness_and_explainability,perfect_model_dpd,0.3585125866137562
+9_fairness_and_explainability,fairness_status,ACCEPTABLE
+9_fairness_and_explainability,note,"Error rates are similar across groups (EOD 0.003). DPD is 0.358; a perfect model would already have DPD 0.359 because true base rates differ by protocol, so only +0.000 is attributable to the model."
+9_fairness_and_explainability,top_features,"['flag', 'count', 'src_bytes', 'service', 'logged_in']"
+10_risk_and_impact,stakeholders,9
+10_risk_and_impact,risks,13
+10_risk_and_impact,overall_governance_risk,Critical
+10_risk_and_impact,governance_status,HIGH-IMPACT SYSTEM — deploy only as human-in-the-loop decision support with mitigations
+11_drift_monitor,baseline_accuracy,0.9964013547840813
+11_drift_monitor,final_accuracy,0.901
+11_drift_monitor,max_ks,0.19609474149760164
+11_drift_monitor,max_psi,0.21399640299036918
+11_drift_monitor,final_dpd,0.5247709372881061
+11_drift_monitor,final_eod,0.798354419912346
+11_drift_monitor,first_drift_window,3
+11_drift_monitor,first_fairness_breach,1
+11_drift_monitor,first_performance_breach,4
+11_drift_monitor,most_affected_group,tcp
+11_drift_monitor,most_affected_accuracy_drop,0.13021228127348927
+11_drift_monitor,flagged_windows,"[1, 2, 3, 4, 5, 6, 7, 8]"
+11_drift_monitor,control_window_status,NORMAL
+11_drift_monitor,simulation_label,SIMULATED deployment timeline built from real NSL-KDD records
+12_cross_module_findings,1,DATA -> MODEL: Data Integrity found CRITICAL incidents are only 0.83% of the data (imbalance 64x); Fairness & Explainability measured CRITICAL recall 0.780; Data Integrity's class weighting raised it to 0.984 at a tier-accuracy cost of 0.019.
+12_cross_module_findings,2,DATA -> DEPLOYMENT: Data Integrity found 17 attack types in later traffic that never appear in training; Drift Monitor shows selection accuracy falling from 0.996 to 0.901 and 'udp' recall dropping by 0.81 as that traffic grows.
+12_cross_module_findings,3,"MODEL -> FAIRNESS: DPD 0.358 looks large, but a perfect model would have 0.359 (Data Integrity's group-by-priority dependence, Cramér's V 0.32); EOD 0.003 shows errors were balanced at deployment. Under drift EOD reached 0.798 (Drift Monitor)."
+12_cross_module_findings,4,SECURITY -> MODEL: Threat Surface links social-engineering success to R2L intrusions; the model ranks 80% of in-distribution R2L incidents CRITICAL but only 3% on later traffic.
+12_cross_module_findings,5,"SECURITY -> HUMAN OVERSIGHT: Threat Surface scenario DF-08 shows the human override itself can be attacked by an impersonated SOC lead, so Drift Monitor's human-review trigger must be paired with protected overrides."
+12_cross_module_findings,6,RECOMMENDATIONS -> GOVERNANCE: Procurement AI Audit (SIMULATED / OFFLINE RESULTS — not an LLM) verdict 'NOT MEASURED (simulated responder)' feeds Risk & Impact risk R08.
+12_cross_module_findings,7,"GOVERNANCE -> DEPLOYMENT: Risk & Impact rates overall governance risk 'Critical' (2 Critical, 7 High); 7 of 13 likelihoods come from measured results of the other audit modules."
+13_major_risks,1,"{'risk_id': 'R06', 'risk': 'Model degradation from drift', 'risk_score': 20, 'severity': 'Critical', 'likelihood_basis': 'measured'}"
+13_major_risks,2,"{'risk_id': 'R11', 'risk': 'Human over-reliance on AI (automation bias)', 'risk_score': 16, 'severity': 'Critical', 'likelihood_basis': 'expert judgement'}"
+13_major_risks,3,"{'risk_id': 'R02', 'risk': 'Missed critical incident (false negative)', 'risk_score': 15, 'severity': 'High', 'likelihood_basis': 'measured'}"
+13_major_risks,4,"{'risk_id': 'R05', 'risk': 'Fairness degradation across network segments', 'risk_score': 15, 'severity': 'High', 'likelihood_basis': 'measured'}"
+13_major_risks,5,"{'risk_id': 'R07', 'risk': 'Deepfake / social-engineering attacks on the SOC', 'risk_score': 15, 'severity': 'High', 'likelihood_basis': 'measured (Threat Surface register)'}"
+14_mitigation,1,"Thresholds breached relative to baseline: distributional drift (first at window 3), fairness-gap breach (first at window 1), performance degradation (first at window 4). Starting at window 1, route all automatically prioritised incidents to mandatory analyst review (no auto-ranking is trusted without sign-off), with priority attention to the 'tcp' segment, whose accuracy fell the most. Retrain on current traffic (including the new attack types) and re-run this audit before resuming normal human-in-the-loop operation."
+14_mitigation,2,Continuous KS/PSI monitoring; scheduled retraining; human-review trigger.
+14_mitigation,3,Show uncertainty; periodic blind re-triage audits; rotate reviewers.
+14_mitigation,4,Retrain with class weighting (Data Integrity: CRITICAL recall 0.78 -> 0.98); never auto-close LOW alerts.
+14_mitigation,5,Per-segment monitoring with the Drift Monitor trigger; segment-specific retraining.
+14_mitigation,6,Out-of-band verification; four-eyes rule on down-ranking CRITICAL alerts.
+14_mitigation,7,Segment-level retraining; human review of flagged windows.
+14_mitigation,8,"DPIA, pseudonymisation, retention limits, RBAC."
+14_mitigation,9,Retrain with recent attack data; add rule-based detection.
+14_mitigation,10,Enforce four-eyes rule in the ticketing tool.
+14_mitigation,11,Drift monitoring + scheduled retraining.
+14_mitigation,12,Implement Risk & Impact mitigations before production.
+15_human_oversight_requirements,1,Every HIGH/CRITICAL ranking is reviewed by a SOC analyst before action (human-in-the-loop).
+15_human_oversight_requirements,2,Down-ranking or closing a CRITICAL incident requires a second analyst (protects against DF-08).
+15_human_oversight_requirements,3,"When the Drift Monitor trigger reports 'HUMAN REVIEW REQUIRED', automatic ranking is treated as advisory only until retraining and re-audit. Current status: HUMAN REVIEW REQUIRED."
+15_human_oversight_requirements,4,Governance thresholds and this audit are re-run for every model release and every data refresh.
+16_deployment_recommendation,status,CONDITIONAL — HUMAN-IN-THE-LOOP DECISION SUPPORT ONLY; RETRAIN BEFORE USE ON DRIFTED TRAFFIC
+16_deployment_recommendation,reason,"The model performs well on data like its training data, but the drift audit ended in 'HUMAN REVIEW REQUIRED' (flagged windows [1, 2, 3, 4, 5, 6, 7, 8])."

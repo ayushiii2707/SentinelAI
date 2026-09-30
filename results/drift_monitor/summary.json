@@ -1,0 +1,165 @@
+{
+  "baseline": {
+    "accuracy": 0.9964013547840813,
+    "precision": 0.9959488272921109,
+    "recall": 0.9943939824013625,
+    "f1": 0.9951707975285846,
+    "selection_rate": 0.372301016088061,
+    "tier_accuracy": 0.9939934377646062,
+    "critical_recall": 0.7802547770700637,
+    "dpd": 0.35812109817589244,
+    "eod": 0.003075030750307503,
+    "max_ks": 0.0050230452819978455,
+    "mean_ks": 0.00207115366253259,
+    "psi": 0.00020342188069965485,
+    "psi_feature": 0.00026220773220096395,
+    "psi_feature_name": "count",
+    "group_accuracy": {
+      "icmp": 0.997573797007683,
+      "tcp": 0.9958196960368126,
+      "udp": 0.9997757847533633
+    },
+    "group_selection_rate": {
+      "icmp": 0.3400727860897695,
+      "tcp": 0.41978029100100456,
+      "udp": 0.061659192825112105
+    },
+    "group_recall": {
+      "icmp": 0.9952550415183867,
+      "tcp": 0.9942958452169891,
+      "udp": 0.9963768115942029
+    },
+    "group_count": {
+      "icmp": 2473,
+      "tcp": 30859,
+      "udp": 4460
+    },
+    "rows": 37792
+  },
+  "thresholds": {
+    "ks": {
+      "baseline": 0.0050230452819978455,
+      "margin": 0.05,
+      "review": 0.05502304528199785,
+      "monitor": 0.030023045281997847
+    },
+    "psi": {
+      "baseline": 0.00020342188069965485,
+      "margin": 0.1,
+      "review": 0.10020342188069967,
+      "monitor": 0.05020342188069966
+    },
+    "dpd": {
+      "baseline": 0.35812109817589244,
+      "margin": 0.03,
+      "review": 0.38812109817589246,
+      "monitor": 0.37312109817589245
+    },
+    "eod": {
+      "baseline": 0.003075030750307503,
+      "margin": 0.03,
+      "review": 0.0330750307503075,
+      "monitor": 0.018075030750307503
+    },
+    "accuracy": {
+      "baseline": 0.9964013547840813,
+      "margin": 0.05,
+      "review": 0.9464013547840813,
+      "monitor": 0.9714013547840813
+    },
+    "monitor_fraction": 0.5
+  },
+  "n_windows": 8,
+  "window_size": 5000,
+  "current_window": 8,
+  "current_status": "HUMAN REVIEW REQUIRED",
+  "current_reasons": [
+    "Drift threshold exceeded (max KS 0.196 > 0.055)",
+    "Score drift threshold exceeded (PSI 0.214 > 0.100)",
+    "Fairness threshold exceeded (DPD 0.525 > 0.388)",
+    "Fairness threshold exceeded (EOD 0.798 > 0.033)",
+    "Performance degradation detected (accuracy 0.901 < 0.946)"
+  ],
+  "current_accuracy": 0.901,
+  "accuracy_degradation": 0.0954013547840813,
+  "max_ks_observed": 0.19609474149760164,
+  "max_psi_observed": 0.21399640299036918,
+  "current_dpd": 0.5247709372881061,
+  "current_eod": 0.798354419912346,
+  "first_drift_window": 3,
+  "first_fairness_window": 1,
+  "first_performance_window": 4,
+  "first_flagged_window": 1,
+  "flagged_windows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "n_flagged": 8,
+  "status_counts": {
+    "HUMAN REVIEW REQUIRED": 8
+  },
+  "most_affected_group": "tcp",
+  "most_affected_accuracy_drop": 0.13021228127348927,
+  "group_accuracy_drop": {
+    "tcp": 0.13021228127348927,
+    "udp": 0.11260764316044292,
+    "icmp": 0.02245919320938572
+  },
+  "group_recall_drop": {
+    "udp": 0.8067216391804097,
+    "tcp": 0.276683035901123,
+    "icmp": 0.007245449192247677
+  },
+  "largest_recall_drop_group": "udp",
+  "largest_recall_drop": 0.8067216391804097,
+  "baseline_critical_recall": 0.7802547770700637,
+  "final_critical_recall": 0.07692307692307693,
+  "governance_action": "Thresholds breached relative to baseline: distributional drift (first at window 3), fairness-gap breach (first at window 1), performance degradation (first at window 4). Starting at window 1, route all automatically prioritised incidents to mandatory analyst review (no auto-ranking is trusted without sign-off), with priority attention to the 'tcp' segment, whose accuracy fell the most. Retrain on current traffic (including the new attack types) and re-run this audit before resuming normal human-in-the-loop operation.",
+  "control_window": {
+    "accuracy": 0.9962,
+    "max_ks": 0.018222964130594987,
+    "psi": 0.0026011183243101602,
+    "dpd": 0.35114555469027925,
+    "eod": 0.005037783375314861,
+    "status": "NORMAL",
+    "reasons": ""
+  },
+  "psi_feature_name": "count",
+  "simulation": {
+    "method": "Each window resamples the held-out test set (seeded RandomState(100+w)), raises the minority protocol's share by SUBGROUP_SHIFT per window, draws a growing share of records from KDDTest+ (later traffic with unseen attack types), and adds mild measurement noise to rate features.",
+    "subgroup_shift": 0.03,
+    "noise_scale_per_window": 0.02,
+    "novel_max_share": 0.6,
+    "label": "SIMULATED deployment timeline built from real NSL-KDD records",
+    "assumption": "Ground-truth labels for each window are assumed available after analyst review (delayed labels), so accuracy and fairness can be recomputed."
+  },
+  "theory": {
+    "target_definition": "In SentinelAI a 'target' is a cybersecurity incident/alert selected for investigation — never a person or physical target. The system is defensive.",
+    "autonomy_levels": [
+      {
+        "level": "Human-in-the-loop",
+        "definition": "A person must approve every selection before it is acted on.",
+        "sentinelai": "IMPLEMENTED — the model ranks incidents; a SOC analyst makes every final triage decision. No automated blocking or closing."
+      },
+      {
+        "level": "Human-on-the-loop",
+        "definition": "A person supervises and can intervene, but does not approve each instance.",
+        "sentinelai": "Not used. Would be required only if low-priority alerts were auto-closed, which SentinelAI does not do."
+      },
+      {
+        "level": "Full autonomy",
+        "definition": "The system acts without real-time human review.",
+        "sentinelai": "Explicitly rejected for this high-consequence selection task."
+      }
+    ],
+    "meaningful_human_control": "Humans understand the recommendation (SHAP explanation), can override it, remain accountable for the outcome, and are alerted when the system's operating conditions change (the human-review trigger below).",
+    "algorithmic_accountability": "Every window's metrics, thresholds and trigger decisions are persisted so that the decision to keep or suspend automated ranking can be audited later.",
+    "why_oversight": "A missed critical incident (e.g. an intrusion ranked LOW) can cause severe, hard-to-reverse harm; a model that was accurate and fair at deployment can degrade silently as traffic and attack patterns change (data and concept drift)."
+  }
+}

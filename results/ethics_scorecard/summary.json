@@ -1,0 +1,37 @@
+{
+  "dimensions": 9,
+  "checks": 27,
+  "outcome_counts": {
+    "PASS": 20,
+    "PARTIAL": 4,
+    "FAIL": 3
+  },
+  "high_risk_dimensions": [
+    "Fairness",
+    "Security",
+    "Reliability"
+  ],
+  "high_risk_issues": [
+    "Fairness holds as the deployment environment changes",
+    "Downstream intrusions (R2L) remain detectable on newer traffic",
+    "Performance is stable under drift"
+  ],
+  "human_oversight_status": "Partially satisfied",
+  "transparency_status": "Satisfied",
+  "accountability_status": "Satisfied",
+  "methodology": {
+    "approach": "Evidence-based checklist. The ChatGPT checklist of the reference Ethics Scorecard lab method (fairness, transparency, privacy, accountability, safety, human control) is applied to SentinelAI, extended with security, explainability and reliability; each criterion is a computed check.",
+    "outcomes": {
+      "PASS": 2,
+      "PARTIAL": 1,
+      "FAIL": 0
+    },
+    "category_risk_rule": "any FAIL -> High; else any PARTIAL -> Medium; else Low",
+    "no_single_score": "No overall 'ethics score' is produced: averaging unlike dimensions would hide serious failures behind good results elsewhere.",
+    "frameworks": [
+      "UNESCO Recommendation on the Ethics of AI (2021)",
+      "IEEE Ethically Aligned Design (2019)",
+      "OECD AI Principles"
+    ]
+  }
+}

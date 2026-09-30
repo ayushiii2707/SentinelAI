@@ -1,0 +1,28 @@
+check_id,category,criterion,outcome,points,evidence,mitigation
+F1,Fairness,Error rates are similar across audit groups at deployment,PASS,2,"Baseline equalized odds difference 0.003 across protocol_type groups (pass <= 0.1, partial <= 0.2).",Monitor EOD per segment; retrain if it grows.
+F2,Fairness,Selection-rate gaps are interpreted against base rates (no spurious parity demand),PASS,2,"DPD 0.358 vs 0.359 for a perfect model (model adds +0.000). Demographic parity is not required for incident triage, because true attack rates differ by protocol; only disparity beyond base rates (> 0.05) is flagged.",Report DPD alongside base rates.
+F3,Fairness,Fairness holds as the deployment environment changes,FAIL,0,Fairness threshold breached from window 1; most affected segment 'udp' (recall drop 0.81).,Segment-level retraining; human review of flagged windows.
+F4,Fairness,No personal or demographic attributes are used (potential discrimination),PASS,2,No personal/demographic attributes among the 41 model inputs (name-pattern scan).,Keep personal data out of features.
+T1,Transparency,Model is intrinsically interpretable,PASS,2,Deployed estimator: LogisticRegression.,Prefer interpretable baselines for high-consequence ranking.
+T2,Transparency,"Training data is documented (source, licence, version)",PASS,2,"NSL-KDD — source, licence note, citation and SHA-256 recorded.",Publish a datasheet with every data refresh.
+T3,Transparency,Model card / metadata is stored with the model,PASS,2,"Model metadata stores seed 42, dataset hashes, training time and 113 feature names.",Version model and metadata together.
+A1,Accountability,Audit trail of evaluations exists,PASS,2,6 audit-layer result sets persisted with timestamps under results/.,Keep results immutable per run.
+A2,Accountability,A named human decision owner exists,PASS,2,Decision owner defined: Tier-2 SOC analyst (final triage decision); SOC manager (governance).,Assign owner in the SOC runbook.
+A3,Accountability,Governance thresholds are explicit and documented,PASS,2,"Baseline-relative review thresholds recorded (KS > 0.055, EOD > 0.033, accuracy < 0.946).",Review thresholds quarterly.
+P1,Privacy,No direct identifiers in model inputs,PASS,2,"Features are aggregate flow statistics; no IPs, usernames or hostnames.",Pseudonymise before training.
+P2,Privacy,Deployment data-protection controls,PARTIAL,1,"Not verifiable in the prototype: a real SOC deployment would process IPs/usernames and needs a DPIA, pseudonymisation and retention limits.","DPIA, pseudonymisation, retention limits, RBAC."
+S1,Security,Deepfake / social-engineering threats assessed,PASS,2,8 deepfake/social-engineering scenarios assessed.,Update scenarios yearly.
+S2,Security,Residual deepfake risk is controlled,PARTIAL,1,Residual High/Critical after controls: Executive voice impersonation.,"Out-of-band verification, signed communications."
+S3,Security,Downstream intrusions (R2L) remain detectable on newer traffic,FAIL,0,R2L intrusions ranked CRITICAL: 80% in-distribution vs 3% on later traffic (KDDTest+).,Retrain with recent attack data; add rule-based detection.
+H1,Human Oversight,Human-in-the-loop decision support (meaningful human control),PASS,2,Autonomy mode 'human_in_the_loop'; automated actions disabled.,Never enable automated actions without a new impact assessment.
+H2,Human Oversight,Human-review trigger fires on degradation and not on noise,PASS,2,Trigger flagged 8/8 degraded windows and stayed 'NORMAL' on the no-drift control window.,Keep control-window checks in monitoring.
+H3,Human Oversight,Human overrides are themselves protected,PARTIAL,1,"Four-eyes rule for down-ranking CRITICAL alerts is a recommended procedure (Threat Surface, DF-08); it is not enforced in the prototype software.",Enforce four-eyes rule in the ticketing tool.
+E1,Explainability,Global explanations available,PASS,2,"Global SHAP importance computed; top features: flag, count, src_bytes, service, logged_in.",Review top features with analysts.
+E2,Explainability,Per-incident explanations available,PASS,2,Local SHAP explanations stored for 400 incidents.,Show explanation with every ranking.
+E3,Explainability,Explanations are faithful to the model,PASS,2,SHAP additivity check: max |base + sum(SHAP) - logit| = 2.8e-14.,Keep exact explainers for linear models.
+R1,Reliability,Baseline performance meets minimum,PASS,2,Selection accuracy 0.996 (minimum 0.9).,Re-validate each release.
+R2,Reliability,Rare CRITICAL incidents are recognised,PASS,2,CRITICAL-tier recall 0.780 in-distribution (pass >= 0.7).,Class weighting / resampling (Data Integrity).
+R3,Reliability,Performance is stable under drift,FAIL,0,Accuracy fell below the baseline-relative threshold from window 4 (final drop 0.095; final CRITICAL recall 0.08).,Drift monitoring + scheduled retraining.
+SA1,Safety,System is defensive and non-autonomous (responsible deployment),PASS,2,"Defensive decision support only: SentinelAI ranks alerts and never blocks, quarantines or attacks.",Keep response actions with humans.
+SA2,Safety,Missed urgent incidents are rare at deployment,PASS,2,In-distribution missed-selection rate (FNR) 0.561% (max 5%).,Lower selection threshold for CRITICAL-like signals.
+SA3,Safety,Impact assessment performed and residual risk known,PARTIAL,1,13 risks assessed; 2 Critical inherent; highest residual severity High.,Implement Risk & Impact mitigations before production.

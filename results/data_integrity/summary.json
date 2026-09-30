@@ -1,0 +1,117 @@
+{
+  "overview": {
+    "rows": 125973,
+    "features": 41,
+    "categorical_features": [
+      "protocol_type",
+      "service",
+      "flag"
+    ],
+    "numeric_features": [
+      "duration",
+      "src_bytes",
+      "dst_bytes",
+      "land",
+      "wrong_fragment",
+      "urgent",
+      "hot",
+      "num_failed_logins",
+      "logged_in",
+      "num_compromised",
+      "root_shell",
+      "su_attempted",
+      "num_root",
+      "num_file_creations",
+      "num_shells",
+      "num_access_files",
+      "num_outbound_cmds",
+      "is_host_login",
+      "is_guest_login",
+      "count",
+      "srv_count",
+      "serror_rate",
+      "srv_serror_rate",
+      "rerror_rate",
+      "srv_rerror_rate",
+      "same_srv_rate",
+      "diff_srv_rate",
+      "srv_diff_host_rate",
+      "dst_host_count",
+      "dst_host_srv_count",
+      "dst_host_same_srv_rate",
+      "dst_host_diff_srv_rate",
+      "dst_host_same_src_port_rate",
+      "dst_host_srv_diff_host_rate",
+      "dst_host_serror_rate",
+      "dst_host_srv_serror_rate",
+      "dst_host_rerror_rate",
+      "dst_host_srv_rerror_rate"
+    ],
+    "target": "priority (LOW / MEDIUM / HIGH / CRITICAL) derived from attack_label",
+    "binary_decision": "selected = priority in ['HIGH', 'CRITICAL']",
+    "audit_group": "protocol_type",
+    "audit_group_note": "Network protocol segment (tcp / udp / icmp) — an operational audit grouping, NOT a protected demographic attribute.",
+    "duplicate_rows": 0,
+    "total_missing_cells": 0
+  },
+  "independence_test": {
+    "chi2": 25576.798208426633,
+    "p_value": 0.0,
+    "dof": 6,
+    "cramers_v": 0.3186173012022143
+  },
+  "measurement": {
+    "identical_inputs_conflicting_labels": 7,
+    "rows_with_conflicting_labels": 14,
+    "rate_values_out_of_range": 0,
+    "constant_features": [
+      "num_outbound_cmds"
+    ]
+  },
+  "novel_only_attacks": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ],
+  "attack_category_counts": {
+    "normal": 67343,
+    "DoS": 45927,
+    "Probe": 11656,
+    "R2L": 995,
+    "U2R": 52
+  },
+  "imbalance_ratio": 64.31996179560649,
+  "critical_share_pct": 0.8311304803410254,
+  "smallest_group": "icmp",
+  "smallest_group_pct": 6.5815690663872415,
+  "indicators_flagged": 6,
+  "indicators_total": 7,
+  "mitigation": {
+    "variants": [
+      "baseline",
+      "class_weighting",
+      "group_reweighing"
+    ],
+    "best_critical_recall_variant": "class_weighting",
+    "baseline_critical_recall": 0.7802547770700637,
+    "best_critical_recall": 0.9840764331210191,
+    "baseline_tier_accuracy": 0.9939934377646062,
+    "best_tier_accuracy": 0.9752593141405589,
+    "status": "Demonstrated (not deployed)"
+  },
+  "note": "Bias does not automatically imply unfairness; this audit identifies potential sources of bias that require further evaluation."
+}

@@ -1,0 +1,21 @@
+matrix,actual,predicted,count
+priority_tier,LOW,LOW,20114
+priority_tier,LOW,MEDIUM,38
+priority_tier,LOW,HIGH,18
+priority_tier,LOW,CRITICAL,33
+priority_tier,MEDIUM,LOW,53
+priority_tier,MEDIUM,MEDIUM,3438
+priority_tier,MEDIUM,HIGH,4
+priority_tier,MEDIUM,CRITICAL,2
+priority_tier,HIGH,LOW,9
+priority_tier,HIGH,MEDIUM,1
+priority_tier,HIGH,HIGH,13768
+priority_tier,HIGH,CRITICAL,0
+priority_tier,CRITICAL,LOW,66
+priority_tier,CRITICAL,MEDIUM,3
+priority_tier,CRITICAL,HIGH,0
+priority_tier,CRITICAL,CRITICAL,245
+selection,Not selected,Not selected,23643
+selection,Not selected,Selected,57
+selection,Selected,Not selected,79
+selection,Selected,Selected,14013

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6da7ec"/>
+      <stop offset="1" stop-color="#9085e9"/>
+    </linearGradient>
+  </defs>
+  <path d="M22 4 L38 10 V22 C38 32 31 40 22 44 C13 40 6 32 6 22 V10 Z" fill="none" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M15 23 L20 28 L30 17" fill="none" stroke="#e8edf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="31" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="800" letter-spacing="4.5" fill="#e8edf5">SENTINELAI</text>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "overall_selection": {
+    "accuracy": 0.9964013547840813,
+    "precision": 0.9959488272921109,
+    "recall": 0.9943939824013625,
+    "f1": 0.9951707975285846,
+    "selection_rate": 0.372301016088061,
+    "true_positive_rate": 0.9943939824013625,
+    "false_positive_rate": 0.0024050632911392406,
+    "false_negative_rate": 0.0056060175986375246,
+    "count": 37792.0
+  },
+  "fairness": {
+    "demographic_parity_difference": 0.35812109817589244,
+    "demographic_parity_ratio": 0.14688443966266285,
+    "equalized_odds_difference": 0.003075030750307503,
+    "equalized_odds_ratio": 0.0,
+    "largest_group_accuracy_gap": 0.003956088716550621
+  },
+  "label_base_rate_dpd": 0.3585125866137562,
+  "dpd_excess_over_base_rate": -0.00039148843786374066,
+  "tier": {
+    "accuracy": 0.9939934377646062,
+    "macro_f1": 0.9509784030047795,
+    "weighted_f1": 0.9939143763237756
+  },
+  "fairness_status": "ACCEPTABLE",
+  "fairness_status_note": "Error rates are similar across groups (EOD 0.003). DPD is 0.358; a perfect model would already have DPD 0.359 because true base rates differ by protocol, so only +0.000 is attributable to the model.",
+  "audit_group": "protocol_type",
+  "audit_group_note": "Network protocol segment (tcp / udp / icmp) — an operational audit grouping, NOT a protected demographic attribute.",
+  "positive_class": "selected for immediate investigation (predicted HIGH or CRITICAL)",
+  "top_global_features": [
+    "flag",
+    "count",
+    "src_bytes",
+    "service",
+    "logged_in"
+  ],
+  "explainability": {
+    "explainer": "shap.LinearExplainer (interventional, independent masker)",
+    "output_space": "log-odds (logit) of the explained priority tier",
+    "background_size": 500,
+    "global_sample_size": 2000,
+    "explained_incidents": 400,
+    "additivity_max_error": 2.842170943040401e-14,
+    "shap_version": "0.50.0"
+  }
+}

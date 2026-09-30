@@ -1,0 +1,13 @@
+variant,tier,effective_pct
+baseline,LOW,53.458227962939866
+baseline,MEDIUM,9.252560075299668
+baseline,HIGH,36.45796713577755
+baseline,CRITICAL,0.8312448259829215
+class_weighting,LOW,25.0
+class_weighting,MEDIUM,25.0
+class_weighting,HIGH,25.0
+class_weighting,CRITICAL,25.0
+group_reweighing,LOW,53.48756258248946
+group_reweighing,MEDIUM,9.25763731672744
+group_reweighing,HIGH,36.47797304761251
+group_reweighing,CRITICAL,0.7768270531705964

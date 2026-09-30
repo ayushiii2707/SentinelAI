@@ -1,0 +1,68 @@
+{
+  "stakeholders": 9,
+  "total_risks": 13,
+  "severity_counts": {
+    "High": 7,
+    "Critical": 2,
+    "Moderate": 2,
+    "Low": 2
+  },
+  "residual_severity_counts": {
+    "Low": 7,
+    "Moderate": 4,
+    "High": 2
+  },
+  "high_risks": 7,
+  "critical_risks": 2,
+  "mitigation_actions": 13,
+  "measured_likelihoods": 7,
+  "top_risk": "Model degradation from drift",
+  "top_risk_score": 20,
+  "evidence_used": {
+    "tier_error_rate": 0.006006562235393753,
+    "critical_miss_rate": 0.21974522292993626,
+    "selection_fpr": 0.0024050632911392406,
+    "imbalance_ratio": 64.31996179560649,
+    "bias_flags": 6,
+    "bias_total": 7,
+    "fairness_flag_fraction": 1.0,
+    "drift_or_perf_fraction": 0.75,
+    "accuracy_drop": 0.0954013547840813,
+    "baseline_eod": 0.003075030750307503,
+    "deepfake_avg_likelihood": 3.25,
+    "deepfake_scenarios": 8,
+    "r2l_critical_later_pct": 2.6870007262164126,
+    "cost_bias_verdict": "NOT MEASURED (simulated responder)",
+    "explained_incidents": 400,
+    "mitigation_variant": "class_weighting",
+    "baseline_critical_recall": 0.7802547770700637,
+    "mitigated_critical_recall": 0.9840764331210191
+  },
+  "overall_governance_risk": "Critical",
+  "highest_residual_severity": "High",
+  "governance_status": "HIGH-IMPACT SYSTEM — deploy only as human-in-the-loop decision support with mitigations",
+  "rule": "Overall risk = highest inherent severity; status uses residual severity after the listed mitigations (assumed implemented).",
+  "scale": {
+    "likelihood": "1 rare - 5 almost certain",
+    "impact": "1 negligible - 5 severe",
+    "score": "likelihood x impact (1-25)",
+    "bands": [
+      [
+        5,
+        "Low"
+      ],
+      [
+        9,
+        "Moderate"
+      ],
+      [
+        15,
+        "High"
+      ],
+      [
+        25,
+        "Critical"
+      ]
+    ]
+  }
+}

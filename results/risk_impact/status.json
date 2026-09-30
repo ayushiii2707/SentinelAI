@@ -1,0 +1,13 @@
+{
+  "experiment": "risk_impact",
+  "status": "COMPLETE",
+  "completed_at": "2026-09-30T09:50:35+00:00",
+  "files": [
+    "ieee_mapping.csv",
+    "risk_register.csv",
+    "stakeholders.csv",
+    "summary.json",
+    "unesco_mapping.csv"
+  ],
+  "notes": ""
+}

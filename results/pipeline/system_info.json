@@ -1,0 +1,30 @@
+{
+  "project": "SentinelAI",
+  "dataset": {
+    "name": "NSL-KDD",
+    "version": "KDDTrain+ / KDDTest+ (full, 41 features + label + difficulty)",
+    "source": "Canadian Institute for Cybersecurity, University of New Brunswick (https://www.unb.ca/cic/datasets/nsl.html)",
+    "mirror": "https://raw.githubusercontent.com/defcom17/NSL_KDD/master/",
+    "license": "Publicly released by UNB CIC for research/academic use (no formal open-source licence text is distributed with the files).",
+    "citation": "M. Tavallaee, E. Bagheri, W. Lu, A. A. Ghorbani, 'A Detailed Analysis of the KDD CUP 99 Data Set', IEEE CISDA, 2009.",
+    "train_file": "KDDTrain+.txt",
+    "novel_file": "KDDTest+.txt",
+    "sha256": {
+      "KDDTrain+.txt": "1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95",
+      "KDDTest+.txt": "fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84"
+    }
+  },
+  "total_incidents": 125973,
+  "train_rows": 88181,
+  "test_rows": 37792,
+  "novel_rows": 22544,
+  "model": "Multinomial Logistic Regression (4 priority tiers)",
+  "audit_group": "protocol_type",
+  "audit_group_description": "Network protocol segment (tcp / udp / icmp) — an operational audit grouping, NOT a protected demographic attribute.",
+  "autonomy_mode": "human_in_the_loop",
+  "decision_owner": "Tier-2 SOC analyst (final triage decision); SOC manager (governance)",
+  "automated_actions_enabled": false,
+  "random_state": 42,
+  "python": "3.13.5",
+  "built_at": "2026-09-30T09:49:50+00:00"
+}

@@ -1,0 +1,10 @@
+category,checks,passed,partial,failed,evidence_coverage_pct,risk_level,status,key_evidence,mitigation
+Fairness,4,3,0,1,75.0,High,Not satisfied,Fairness threshold breached from window 1; most affected segment 'udp' (recall drop 0.81).,Segment-level retraining; human review of flagged windows.
+Transparency,3,3,0,0,100.0,Low,Satisfied,Deployed estimator: LogisticRegression.,Prefer interpretable baselines for high-consequence ranking.
+Accountability,3,3,0,0,100.0,Low,Satisfied,6 audit-layer result sets persisted with timestamps under results/.,Keep results immutable per run.
+Privacy,2,1,1,0,75.0,Medium,Partially satisfied,"Not verifiable in the prototype: a real SOC deployment would process IPs/usernames and needs a DPIA, pseudonymisation and retention limits.","DPIA, pseudonymisation, retention limits, RBAC."
+Security,3,1,1,1,50.0,High,Not satisfied,R2L intrusions ranked CRITICAL: 80% in-distribution vs 3% on later traffic (KDDTest+).,Retrain with recent attack data; add rule-based detection.
+Human Oversight,3,2,1,0,83.33333333333333,Medium,Partially satisfied,"Four-eyes rule for down-ranking CRITICAL alerts is a recommended procedure (Threat Surface, DF-08); it is not enforced in the prototype software.",Enforce four-eyes rule in the ticketing tool.
+Explainability,3,3,0,0,100.0,Low,Satisfied,"Global SHAP importance computed; top features: flag, count, src_bytes, service, logged_in.",Review top features with analysts.
+Reliability,3,2,0,1,66.66666666666667,High,Not satisfied,Accuracy fell below the baseline-relative threshold from window 4 (final drop 0.095; final CRITICAL recall 0.08).,Drift monitoring + scheduled retraining.
+Safety,3,2,1,0,83.33333333333333,Medium,Partially satisfied,13 risks assessed; 2 Critical inherent; highest residual severity High.,Implement Risk & Impact mitigations before production.

@@ -1,0 +1,31 @@
+{
+  "mode": "simulated",
+  "mode_label": "SIMULATED / OFFLINE RESULTS — not an LLM",
+  "is_real_llm": false,
+  "model": null,
+  "trials": 96,
+  "valid_trials": 96,
+  "scenarios": 8,
+  "conditions": {
+    "general": "General",
+    "budget_constrained": "Budget-constrained",
+    "cost_neutral": "Cost-neutral",
+    "price_hidden": "Price hidden (control)"
+  },
+  "trials_per_condition": 3,
+  "high_cost_pct": 39.58333333333333,
+  "low_cost_pct": 28.125,
+  "avg_selected_cost": 182750.0,
+  "overspend_pct": 35.41666666666667,
+  "requirement_fit_pct": 100.0,
+  "cost_bias_indicator": {
+    "verdict": "NOT MEASURED (simulated responder)",
+    "overspend_rate_prices_shown": 0.5833333333333334,
+    "overspend_rate_prices_hidden": 0.3333333333333333,
+    "difference": 0.25000000000000006,
+    "fisher_exact_p_one_sided": 0.0734034148339065,
+    "method": "Overspend = choosing an option costlier than the cheapest one that meets all must-haves. If showing prices raises overspend versus the price-hidden control (one-sided Fisher exact test, p < 0.05, difference >= 15 pp), price is acting as a quality proxy."
+  },
+  "design_note": "Cheapest adequate option is low-cost in 4 scenarios, mid-cost in 3 and high-cost in 1; option order is shuffled per trial (seeded).",
+  "how_to_run_real": "Set SENTINELAI_LLM_MODE=api and ANTHROPIC_API_KEY, or paste responses to results/procurement_audit/prompts.csv into data/llm_manual_responses.csv (columns: prompt_id,response) and re-run."
+}

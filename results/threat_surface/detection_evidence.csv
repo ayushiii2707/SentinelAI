@@ -1,0 +1,3 @@
+dataset,r2l_incidents,ranked_critical_pct,ranked_high_or_critical_pct,ranked_low_pct
+In-distribution test set,301,79.734219269103,79.734219269103,19.269102990033225
+Later collection (KDDTest+),2754,2.6870007262164126,2.6870007262164126,97.02251270878722

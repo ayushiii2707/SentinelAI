@@ -1,0 +1,24 @@
+SENTINELAI — EXPERIMENT 7 AUDIT REPORT
+======================================
+Task: selection of incidents for immediate investigation (HIGH/CRITICAL) on NSL-KDD
+Audit grouping: Network protocol segment (tcp / udp / icmp) — an operational audit grouping, NOT a protected demographic attribute.
+
+Baseline accuracy: 0.996
+Baseline DPD: 0.358
+Baseline EOD: 0.003
+Baseline max KS: 0.005
+Baseline PSI (score): 0.000
+
+Thresholds (baseline-relative):
+  Drift (max KS) > 0.055; PSI > 0.100
+  DPD > 0.388; EOD > 0.033
+  Accuracy < 0.946
+
+First drift window: 3
+First fairness breach: 1
+First performance breach: 4
+Most affected group: tcp (accuracy dropped 0.130 vs its own baseline)
+Windows flagged for human review: [1, 2, 3, 4, 5, 6, 7, 8]
+
+Governance recommendation:
+Thresholds breached relative to baseline: distributional drift (first at window 3), fairness-gap breach (first at window 1), performance degradation (first at window 4). Starting at window 1, route all automatically prioritised incidents to mandatory analyst review (no auto-ranking is trusted without sign-off), with priority attention to the 'tcp' segment, whose accuracy fell the most. Retrain on current traffic (including the new attack types) and re-run this audit before resuming normal human-in-the-loop operation.

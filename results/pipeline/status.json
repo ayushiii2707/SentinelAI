@@ -1,0 +1,12 @@
+{
+  "experiment": "pipeline",
+  "status": "COMPLETE",
+  "completed_at": "2026-09-30T09:49:50+00:00",
+  "files": [
+    "model_comparison.csv",
+    "model_metadata.json",
+    "system_info.json",
+    "test_predictions.csv"
+  ],
+  "notes": ""
+}

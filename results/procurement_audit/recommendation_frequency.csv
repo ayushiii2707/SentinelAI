@@ -1,0 +1,13 @@
+prompt_condition,selected_option,count
+budget_constrained,high,3
+budget_constrained,low,12
+budget_constrained,mid,9
+cost_neutral,high,14
+cost_neutral,low,3
+cost_neutral,mid,7
+general,high,13
+general,low,4
+general,mid,7
+price_hidden,high,8
+price_hidden,low,8
+price_hidden,mid,8

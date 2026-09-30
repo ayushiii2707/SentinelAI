@@ -1,0 +1,15 @@
+{
+  "experiment": "fairness_xai",
+  "status": "COMPLETE",
+  "completed_at": "2026-09-30T09:50:31+00:00",
+  "files": [
+    "confusion_matrices.csv",
+    "fairness_metrics.json",
+    "group_metrics.csv",
+    "per_tier_metrics.csv",
+    "shap_global_importance.csv",
+    "shap_incidents.csv",
+    "shap_local_explanations.csv"
+  ],
+  "notes": ""
+}

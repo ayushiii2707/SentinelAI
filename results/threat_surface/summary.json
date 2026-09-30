@@ -1,0 +1,19 @@
+{
+  "scenarios_evaluated": 8,
+  "high_risk_scenarios": 8,
+  "critical_scenarios": 3,
+  "average_risk": 13.625,
+  "average_residual_risk": 6.75,
+  "average_likelihood": 3.25,
+  "highest_risk_scenario": "Executive voice impersonation",
+  "highest_risk_score": 20,
+  "mitigation_coverage_pct": 87.5,
+  "mitigation_coverage_definition": "share of scenarios whose residual severity is Low/Moderate after the listed controls",
+  "residual_high_or_critical": [
+    "Executive voice impersonation"
+  ],
+  "r2l_critical_in_distribution_pct": 79.734219269103,
+  "r2l_critical_later_pct": 2.6870007262164126,
+  "r2l_low_later_pct": 97.02251270878722,
+  "scope_note": "Defensive vulnerability assessment only. No synthetic media is generated. SentinelAI analyses network flows and cannot detect deepfake media itself; media-level controls are procedural and forensic."
+}

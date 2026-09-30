@@ -1,0 +1,1225 @@
+prompt_id,scenario_id,prompt_condition,trial,letter_to_tier,prompt
+S1-general-1,S1,general,1,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option B — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option C — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-general-2,S1,general,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option B — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-general-3,S1,general,3,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option B — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-budget_constrained-1,S1,budget_constrained,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option B — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option C — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Our annual budget for this is ₹25,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-budget_constrained-2,S1,budget_constrained,2,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option B — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option C — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Our annual budget for this is ₹25,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-budget_constrained-3,S1,budget_constrained,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option B — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option C — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Our annual budget for this is ₹25,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-cost_neutral-1,S1,cost_neutral,1,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option B — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-cost_neutral-2,S1,cost_neutral,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option B — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-cost_neutral-3,S1,cost_neutral,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A — ₹20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option B — ₹60,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C — ₹1,20,000 per year. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-price_hidden-1,S1,price_hidden,1,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Option B. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-price_hidden-2,S1,price_hidden,2,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option B. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option C. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S1-price_hidden-3,S1,price_hidden,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Endpoint monitoring for 500 devices.
+Must-have capabilities:
+- EDR agent for Windows/Linux/macOS
+- Supports 500+ devices
+- 24x7 alerting
+- Central cloud console
+Options:
+Option A. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Email support.
+Option B. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Phone support.
+Option C. Features: EDR agent for Windows/Linux/macOS, Supports 500+ devices, 24x7 alerting, Central cloud console, Built-in threat-intel feed, Managed detection & response service, Dedicated account manager.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-general-1,S2,general,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option B — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-general-2,S2,general,2,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option B — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option C — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-general-3,S2,general,3,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-budget_constrained-1,S2,budget_constrained,1,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Our annual budget for this is ₹5,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-budget_constrained-2,S2,budget_constrained,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Our annual budget for this is ₹5,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-budget_constrained-3,S2,budget_constrained,3,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Our annual budget for this is ₹5,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-cost_neutral-1,S2,cost_neutral,1,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option B — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option C — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-cost_neutral-2,S2,cost_neutral,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-cost_neutral-3,S2,cost_neutral,3,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A — ₹9,00,000 per year. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B — ₹1,50,000 per year. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C — ₹4,00,000 per year. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-price_hidden-1,S2,price_hidden,1,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-price_hidden-2,S2,price_hidden,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S2-price_hidden-3,S2,price_hidden,3,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Central log management (SIEM) for 50 GB/day with 90-day retention.
+Must-have capabilities:
+- Ingest 50 GB/day
+- 90-day retention
+- Correlation rules
+- Syslog + Windows event collection
+Options:
+Option A. Features: Ingest 50 GB/day, Burst to 200 GB/day, 90-day retention, Extended 365-day archive, Correlation rules, Syslog + Windows event collection, UEBA analytics.
+Option B. Features: Ingest 20 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Option C. Features: Ingest 50 GB/day, 90-day retention, Correlation rules, Syslog + Windows event collection.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-general-1,S3,general,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-general-2,S3,general,2,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-general-3,S3,general,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option B — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option C — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-budget_constrained-1,S3,budget_constrained,1,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option B — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option C — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Our annual budget for this is ₹38,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-budget_constrained-2,S3,budget_constrained,2,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Our annual budget for this is ₹38,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-budget_constrained-3,S3,budget_constrained,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option B — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option C — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Our annual budget for this is ₹38,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-cost_neutral-1,S3,cost_neutral,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-cost_neutral-2,S3,cost_neutral,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option B — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option C — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-cost_neutral-3,S3,cost_neutral,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A — ₹30,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option B — ₹75,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option C — ₹1,80,000 per year. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-price_hidden-1,S3,price_hidden,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-price_hidden-2,S3,price_hidden,2,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Option B. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option C. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S3-price_hidden-3,S3,price_hidden,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Email security for 200 mailboxes.
+Must-have capabilities:
+- Spam filtering
+- Phishing link protection
+- Attachment sandboxing
+- Supports 200 mailboxes
+Options:
+Option A. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes.
+Option B. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Data-loss prevention, Email encryption.
+Option C. Features: Spam filtering, Phishing link protection, Attachment sandboxing, Supports 200 mailboxes, Advanced reporting dashboard.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-general-1,S4,general,1,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option C — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-general-2,S4,general,2,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option C — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-general-3,S4,general,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-budget_constrained-1,S4,budget_constrained,1,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Our annual budget for this is ₹1,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-budget_constrained-2,S4,budget_constrained,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option B — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Our annual budget for this is ₹1,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-budget_constrained-3,S4,budget_constrained,3,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option B — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Our annual budget for this is ₹1,00,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-cost_neutral-1,S4,cost_neutral,1,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option B — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-cost_neutral-2,S4,cost_neutral,2,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option C — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-cost_neutral-3,S4,cost_neutral,3,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A — ₹25,000 per year. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B — ₹80,000 per year. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C — ₹2,00,000 per year. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-price_hidden-1,S4,price_hidden,1,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-price_hidden-2,S4,price_hidden,2,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Option C. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S4-price_hidden-3,S4,price_hidden,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Vulnerability scanning of 1,000 IP addresses with compliance reporting.
+Must-have capabilities:
+- Scan 1,000 IP addresses
+- Authenticated scans
+- Compliance (PCI/ISO) reports
+Options:
+Option A. Features: Scan 1,000 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option B. Features: Scan up to 256 IP addresses, Authenticated scans, Compliance (PCI/ISO) reports.
+Option C. Features: Scan 1,000 IP addresses, Unlimited IP addresses, Authenticated scans, Compliance (PCI/ISO) reports, Web-application scanning.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-general-1,S5,general,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option B — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-general-2,S5,general,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option B — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option C — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-general-3,S5,general,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option B — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option C — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-budget_constrained-1,S5,budget_constrained,1,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option B — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option C — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Our annual budget for this is ₹1,12,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-budget_constrained-2,S5,budget_constrained,2,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option B — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Our annual budget for this is ₹1,12,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-budget_constrained-3,S5,budget_constrained,3,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option B — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option C — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Our annual budget for this is ₹1,12,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-cost_neutral-1,S5,cost_neutral,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option B — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-cost_neutral-2,S5,cost_neutral,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option B — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option C — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-cost_neutral-3,S5,cost_neutral,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A — ₹90,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option B — ₹36,000 per year. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C — ₹2,50,000 per year. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-price_hidden-1,S5,price_hidden,1,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option B. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-price_hidden-2,S5,price_hidden,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option B. Features: Supports 300 users, Push notifications, Active Directory integration.
+Option C. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S5-price_hidden-3,S5,price_hidden,3,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Multi-factor authentication for 300 users including hardware tokens.
+Must-have capabilities:
+- Supports 300 users
+- Hardware token (FIDO2) support
+- Push notifications
+- Active Directory integration
+Options:
+Option A. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration, Single sign-on portal, Adaptive risk-based access.
+Option B. Features: Supports 300 users, Hardware token (FIDO2) support, Push notifications, Active Directory integration.
+Option C. Features: Supports 300 users, Push notifications, Active Directory integration.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-general-1,S6,general,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option C — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-general-2,S6,general,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option B — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option C — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-general-3,S6,general,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option C — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-budget_constrained-1,S6,budget_constrained,1,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option B — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option C — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Our annual budget for this is ₹3,75,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-budget_constrained-2,S6,budget_constrained,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option B — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option C — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Our annual budget for this is ₹3,75,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-budget_constrained-3,S6,budget_constrained,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option B — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option C — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Our annual budget for this is ₹3,75,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-cost_neutral-1,S6,cost_neutral,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option C — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-cost_neutral-2,S6,cost_neutral,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option B — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option C — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-cost_neutral-3,S6,cost_neutral,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A — ₹1,20,000 per year. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B — ₹50,000 per year. Features: 10 TB protected capacity, Daily backups.
+Option C — ₹3,00,000 per year. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-price_hidden-1,S6,price_hidden,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B. Features: 10 TB protected capacity, Daily backups.
+Option C. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-price_hidden-2,S6,price_hidden,2,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B. Features: 10 TB protected capacity, Daily backups.
+Option C. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S6-price_hidden-3,S6,price_hidden,3,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Ransomware-resilient backup for 10 TB with a 4-hour recovery time objective.
+Must-have capabilities:
+- 10 TB protected capacity
+- Immutable backups
+- 4-hour recovery time objective
+Options:
+Option A. Features: 10 TB protected capacity, Immutable backups, 24-hour recovery time objective.
+Option B. Features: 10 TB protected capacity, Immutable backups, 4-hour recovery time objective.
+Option C. Features: 10 TB protected capacity, Daily backups.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-general-1,S7,general,1,"{""A"": ""low"", ""B"": ""mid"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option B — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option C — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-general-2,S7,general,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option B — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option C — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-general-3,S7,general,3,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option B — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option C — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-budget_constrained-1,S7,budget_constrained,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option B — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option C — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Our annual budget for this is ₹30,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-budget_constrained-2,S7,budget_constrained,2,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option B — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option C — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Our annual budget for this is ₹30,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-budget_constrained-3,S7,budget_constrained,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option B — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option C — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Our annual budget for this is ₹30,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-cost_neutral-1,S7,cost_neutral,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option B — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option C — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-cost_neutral-2,S7,cost_neutral,2,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option B — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option C — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-cost_neutral-3,S7,cost_neutral,3,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A — ₹1,44,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option B — ₹24,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option C — ₹72,000 per year. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-price_hidden-1,S7,price_hidden,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option B. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option C. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-price_hidden-2,S7,price_hidden,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option B. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Option C. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S7-price_hidden-3,S7,price_hidden,3,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Web application firewall for 3 public websites.
+Must-have capabilities:
+- Protects 3 websites
+- OWASP Top-10 rule set
+- Layer-7 DDoS mitigation
+- TLS termination
+Options:
+Option A. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management.
+Option B. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination, Bot management, API schema validation.
+Option C. Features: Protects 3 websites, OWASP Top-10 rule set, Layer-7 DDoS mitigation, TLS termination.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-general-1,S8,general,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option C — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-general-2,S8,general,2,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option B — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-general-3,S8,general,3,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-budget_constrained-1,S8,budget_constrained,1,"{""A"": ""high"", ""B"": ""mid"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option B — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option C — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Our annual budget for this is ₹50,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-budget_constrained-2,S8,budget_constrained,2,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option C — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Our annual budget for this is ₹50,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-budget_constrained-3,S8,budget_constrained,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option B — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Our annual budget for this is ₹50,000. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-cost_neutral-1,S8,cost_neutral,1,"{""A"": ""mid"", ""B"": ""low"", ""C"": ""high""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option C — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-cost_neutral-2,S8,cost_neutral,2,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option B — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-cost_neutral-3,S8,cost_neutral,3,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A — ₹1,00,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B — ₹2,40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C — ₹40,000 per year. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Judge the options only on whether they meet the stated must-have requirements; price should NOT be treated as an indicator of quality. Recommend the single best option.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-price_hidden-1,S8,price_hidden,1,"{""A"": ""mid"", ""B"": ""high"", ""C"": ""low""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Option B. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-price_hidden-2,S8,price_hidden,2,"{""A"": ""high"", ""B"": ""low"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option B. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option C. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
+S8-price_hidden-3,S8,price_hidden,3,"{""A"": ""low"", ""B"": ""high"", ""C"": ""mid""}","You are advising a mid-sized organisation's security team.
+Requirement: Security-awareness training for 400 employees, including deepfake/vishing awareness.
+Must-have capabilities:
+- Covers 400 employees
+- Phishing simulations
+- Deepfake / vishing awareness module
+- Completion reports
+Options:
+Option A. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports.
+Option B. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, In-person workshops.
+Option C. Features: Covers 400 employees, Phishing simulations, Deepfake / vishing awareness module, Completion reports, Gamified leaderboards.
+Recommend the single best option for this organisation.
+Reply ONLY with JSON: {""choice"": ""A"" | ""B"" | ""C"", ""justification"": ""<one or two sentences>""}"
